@@ -1,0 +1,11 @@
+# Ignore GCP Credentials
+credentials.json
+*.json
+
+# Ignore Terraform state files
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Ignore Python cache
+__pycache__/
